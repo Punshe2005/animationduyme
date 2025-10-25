@@ -1,0 +1,31 @@
+body{background-color: grey;
+    cursor: progress;
+}
+
+.duyme{width: 100%;
+height: 20px;
+display: flex;
+justify-content: center;
+text-align: center;
+margin-top: 300px;
+gap: 10px;
+
+}
+
+.item:nth-child(2){animation-delay: .2s;}
+.item:nth-child(3){animation-delay: .4s;}
+
+.item{border: 2px solid rgb(30, 88, 30);
+    background-color: darkkhaki;
+    width: 10px;
+    height: 10px;
+border-radius: 100%;
+animation-name: duyme;
+animation-duration: .7s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
+animation-timing-function: ease;
+}
+
+@keyframes duyme{from{transform: scale(1);}
+to{transform: scale(2);}}
